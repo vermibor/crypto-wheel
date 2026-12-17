@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T09:15:14Z",
-  "btc_price": 44138.07,
+  "generated_at": "2026-12-17T09:15:15Z",
+  "btc_price": 44797.37,
   "settlement": "BTC",
   "config": {
     "global": {
@@ -4001,15 +4001,11 @@
     }
   },
   "hodl": {
-    "start_date": "2026-09-17",
-    "start_price": 76353.28,
-    "current_price": 44138.07,
-    "return_pct": -42.19,
+    "start_date": "2026-09-18",
+    "start_price": 81124.12,
+    "current_price": 44797.37,
+    "return_pct": -44.78,
     "prices": [
-      {
-        "date": "2026-09-17",
-        "price": 76353.28
-      },
       {
         "date": "2026-09-18",
         "price": 81124.12
@@ -4368,7 +4364,11 @@
       },
       {
         "date": "2026-12-16",
-        "price": 44138.07
+        "price": 43867.87
+      },
+      {
+        "date": "2026-12-17",
+        "price": 44797.37
       }
     ]
   },
@@ -4381,78 +4381,6 @@
     "total_trades": 148
   },
   "logs": [
-    {
-      "timestamp": "2026-11-17T10:15:09",
-      "level": "INFO",
-      "message": "BTC=64172 | Cash=0.1027 | Phase=selling_puts | Equity=0.1027",
-      "strategy": "conservative"
-    },
-    {
-      "timestamp": "2026-11-17T10:15:09",
-      "level": "INFO",
-      "message": "Risk check: BTC 64172 < SMA50 78955. Trend filter blocks new puts.",
-      "strategy": "conservative"
-    },
-    {
-      "timestamp": "2026-11-17T10:15:09",
-      "level": "INFO",
-      "message": "END: Equity=0.1027 | Cash=0.1027 | DD=2.4% | Trades=16",
-      "strategy": "conservative"
-    },
-    {
-      "timestamp": "2026-11-17T10:15:09",
-      "level": "INFO",
-      "message": "BTC=64172 | Cash=0.1055 | Phase=selling_puts | Equity=0.1055",
-      "strategy": "moderate"
-    },
-    {
-      "timestamp": "2026-11-17T10:15:09",
-      "level": "INFO",
-      "message": "Risk check: BTC 64172 < SMA50 78955. Trend filter blocks new puts.",
-      "strategy": "moderate"
-    },
-    {
-      "timestamp": "2026-11-17T10:15:09",
-      "level": "INFO",
-      "message": "END: Equity=0.1055 | Cash=0.1055 | DD=3.0% | Trades=26",
-      "strategy": "moderate"
-    },
-    {
-      "timestamp": "2026-11-17T10:15:09",
-      "level": "INFO",
-      "message": "BTC=64172 | Cash=0.0990 | Phase=selling_calls | Equity=0.0990",
-      "strategy": "aggressive"
-    },
-    {
-      "timestamp": "2026-11-17T10:15:09",
-      "level": "INFO",
-      "message": "Risk check: BTC 64172 < SMA50 78955. Trend filter blocks new puts.",
-      "strategy": "aggressive"
-    },
-    {
-      "timestamp": "2026-11-17T10:15:09",
-      "level": "INFO",
-      "message": "END: Equity=0.0990 | Cash=0.0990 | DD=8.1% | Trades=16",
-      "strategy": "aggressive"
-    },
-    {
-      "timestamp": "2026-11-17T10:15:09",
-      "level": "INFO",
-      "message": "BTC=64172 | Cash=0.0943 | Phase=selling_calls | Equity=0.0943",
-      "strategy": "daily"
-    },
-    {
-      "timestamp": "2026-11-17T10:15:09",
-      "level": "INFO",
-      "message": "Risk check: BTC 64172 < SMA50 78955. Trend filter blocks new puts.",
-      "strategy": "daily"
-    },
-    {
-      "timestamp": "2026-11-17T10:15:09",
-      "level": "INFO",
-      "message": "END: Equity=0.0943 | Cash=0.0943 | DD=6.4% | Trades=90",
-      "strategy": "daily"
-    },
     {
       "timestamp": "2026-11-18T10:15:08",
       "level": "INFO",
@@ -6880,19 +6808,91 @@
       "level": "INFO",
       "message": "END: Equity=0.0943 | Cash=0.0943 | DD=6.4% | Trades=90",
       "strategy": "daily"
+    },
+    {
+      "timestamp": "2026-12-17T10:15:09",
+      "level": "INFO",
+      "message": "BTC=44817 | Cash=0.1027 | Phase=selling_puts | Equity=0.1027",
+      "strategy": "conservative"
+    },
+    {
+      "timestamp": "2026-12-17T10:15:09",
+      "level": "INFO",
+      "message": "Risk check: BTC 44817 < SMA50 61342. Trend filter blocks new puts.",
+      "strategy": "conservative"
+    },
+    {
+      "timestamp": "2026-12-17T10:15:09",
+      "level": "INFO",
+      "message": "END: Equity=0.1027 | Cash=0.1027 | DD=2.4% | Trades=16",
+      "strategy": "conservative"
+    },
+    {
+      "timestamp": "2026-12-17T10:15:09",
+      "level": "INFO",
+      "message": "BTC=44817 | Cash=0.1055 | Phase=selling_puts | Equity=0.1055",
+      "strategy": "moderate"
+    },
+    {
+      "timestamp": "2026-12-17T10:15:09",
+      "level": "INFO",
+      "message": "Risk check: BTC 44817 < SMA50 61342. Trend filter blocks new puts.",
+      "strategy": "moderate"
+    },
+    {
+      "timestamp": "2026-12-17T10:15:09",
+      "level": "INFO",
+      "message": "END: Equity=0.1055 | Cash=0.1055 | DD=3.0% | Trades=26",
+      "strategy": "moderate"
+    },
+    {
+      "timestamp": "2026-12-17T10:15:10",
+      "level": "WARNING",
+      "message": "Exchange call fetch_ticker failed (attempt 1/5). Retrying in 2.0s... Error: deribit {\"jsonrpc\":\"2.0\",\"error\":{\"code\":10028,\"message\":\"too_many_requests\"},\"testnet\":true,\"usIn\":1797498909985120,\"usOut\":1797498909985184,\"usDiff\":64}"
+    },
+    {
+      "timestamp": "2026-12-17T10:15:12",
+      "level": "INFO",
+      "message": "BTC=44814 | Cash=0.0990 | Phase=selling_calls | Equity=0.0990",
+      "strategy": "aggressive"
+    },
+    {
+      "timestamp": "2026-12-17T10:15:12",
+      "level": "INFO",
+      "message": "Risk check: BTC 44814 < SMA50 61342. Trend filter blocks new puts.",
+      "strategy": "aggressive"
+    },
+    {
+      "timestamp": "2026-12-17T10:15:12",
+      "level": "INFO",
+      "message": "END: Equity=0.0990 | Cash=0.0990 | DD=8.1% | Trades=16",
+      "strategy": "aggressive"
+    },
+    {
+      "timestamp": "2026-12-17T10:15:12",
+      "level": "WARNING",
+      "message": "Exchange call fetch_ticker failed (attempt 1/5). Retrying in 2.0s... Error: deribit {\"jsonrpc\":\"2.0\",\"error\":{\"code\":10028,\"message\":\"too_many_requests\"},\"testnet\":true,\"usIn\":1797498912265643,\"usOut\":1797498912265727,\"usDiff\":84}"
+    },
+    {
+      "timestamp": "2026-12-17T10:15:14",
+      "level": "INFO",
+      "message": "BTC=44825 | Cash=0.0943 | Phase=selling_calls | Equity=0.0943",
+      "strategy": "daily"
+    },
+    {
+      "timestamp": "2026-12-17T10:15:14",
+      "level": "INFO",
+      "message": "Risk check: BTC 44825 < SMA50 61342. Trend filter blocks new puts.",
+      "strategy": "daily"
+    },
+    {
+      "timestamp": "2026-12-17T10:15:14",
+      "level": "INFO",
+      "message": "END: Equity=0.0943 | Cash=0.0943 | DD=6.4% | Trades=90",
+      "strategy": "daily"
     }
   ],
   "daily_snapshots": [
-    {
-      "date": "2026-11-17",
-      "btc_price": 64171.5,
-      "strategies_run": 4,
-      "trades_executed": 0,
-      "risk_filter_blocks": 4,
-      "risk_filter_reasons": [
-        "BTC 64172 < SMA50 78955"
-      ]
-    },
     {
       "date": "2026-11-18",
       "btc_price": 64654.0,
@@ -7234,6 +7234,18 @@
       "risk_filter_reasons": [
         "BTC 44113 < SMA50 62020",
         "BTC 44124 < SMA50 62020"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "btc_price": 44817.0,
+      "strategies_run": 4,
+      "trades_executed": 0,
+      "risk_filter_blocks": 4,
+      "risk_filter_reasons": [
+        "BTC 44814 < SMA50 61342",
+        "BTC 44817 < SMA50 61342",
+        "BTC 44825 < SMA50 61342"
       ]
     }
   ]
